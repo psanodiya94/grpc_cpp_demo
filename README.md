@@ -36,3 +36,7 @@ Testing:
 ```bash
 cmake -S . -B build -DBUILD_TESTS=OFF
 ```
+
+## Author
+
+Created and maintained by [Pradumn Sanodiya](https://github.com/psanodiya94).
